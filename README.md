@@ -13,10 +13,6 @@ Requer Python 3.12 ou superior.
     python manage.py migrate
     python manage.py runserver
 
-Acesse http://127.0.0.1:8000. Para usar o painel /admin, rode antes `python manage.py createsuperuser`.
-
-Testes: `python manage.py test`
-
 ## O que é persistência
 É manter os dados gravados mesmo depois que o programa é encerrado. Aqui eles ficam no arquivo `db.sqlite3`.
 
